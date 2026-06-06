@@ -1,0 +1,93 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Model and Data files (optional - uncomment if you don't want to track large files)
+# *.safetensors
+# *.pt
+# *.pth
+# *.pkl
+# *.pickle
+# data/raw/
+# data/processed/
+
+# Logs
+*.log
+logs/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+# Trained model files
+model_output/
+results/predictions.csv
+# Trained model files
+model_output/
+
+# Training checkpoints
+results/checkpoint-625/
+
+# Processed datasets
+data/processed/
+
+# Raw datasets
+data/raw/
+
+# Generated prediction files
+results/predictions.csv
